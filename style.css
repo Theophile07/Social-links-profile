@@ -90,10 +90,16 @@ a{
     transform: translate(-50%, -50%);*/
     width: 250px;
 }
-    a{
+a{
     text-decoration: none;
     color: hsl(0, 0%, 100%);
     font-size: 12px;
+}
+
+.location,
+.bio,
+.attribution{
+    font-size: 0.75rem;
 }
 .links{
     display: grid;
